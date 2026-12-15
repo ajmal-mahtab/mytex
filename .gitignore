@@ -1,0 +1,10 @@
+# Compiled binaries / executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Build / output directories
+build/
+dist/
+target/
